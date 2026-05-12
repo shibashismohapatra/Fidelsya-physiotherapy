@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background-color: #f0fafa;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.teal-btn {
+  background-color: #2abfbf;
+  color: white;
+  border-radius: 9999px;
+  padding: 10px 24px;
+  font-weight: 600;
+  transition: background 0.3s;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.teal-btn:hover {
+  background-color: #1a9999;
+}
